@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="6" fill="#143f38"/>
+  <rect x="4.5" y="4.5" width="23" height="23" rx="3" fill="none" stroke="#f4ead4" stroke-width="1.4"/>
+  <text x="16" y="21.5" text-anchor="middle" font-size="14" fill="#f4ead4" font-family="serif">审</text>
+</svg>
